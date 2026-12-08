@@ -1,1 +1,5 @@
+# Etätapaaminen 27.11.26
 
+* Jussi Metson esity ei ole vielä saatavilla 
+
+* [Ignite 2026 Intune uutiset](https://github.com/WPNinjasFi/Tiedostot/blob/main/Tapahtumat/20261127%20Et%C3%A4tapaaminen/Ninja%20tiimi%20-%202026%20Ignite%20Intune%20uutiset.pdf)
