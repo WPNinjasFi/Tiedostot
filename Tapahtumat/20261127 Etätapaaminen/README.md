@@ -1,4 +1,4 @@
-# Etätapaaminen 27.11.26
+# Workplace Ninjas User Grop Finland -etätapahtuma #21, 27.11.26
 
 * Jussi Metson esity ei ole vielä saatavilla 
 
